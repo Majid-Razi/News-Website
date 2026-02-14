@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <form method="post">
+        {%csrf_token%}
+
+        <b>Username:</b><input type="text" name="username" placeholder="Username"><br><br>
+        <b>Password:</b><input type="text" name="password" placeholder="Password"><br><br>
+
+        {% if next%}
+            <input type="hidden" name="next" value="{{next}}">
+        {% endif %}
+        <br>
+        <button type="submit">login</button>
+
+    </form>
+
+</body>
+</html>

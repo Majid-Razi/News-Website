@@ -1,0 +1,110 @@
+# 🐍 Python
+*.py[cod]
+*$py.class
+__pycache__/
+*.log
+*.pot
+*.mo
+*.cache
+*.sqlite3
+*.db
+*.bak
+*.sage.py
+
+# 📦 Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 🔐 Secrets and environment variables
+.env
+.python-version
+
+# 📁 Django static/media files
+/media/
+/staticfiles/
+mystaticfiles/
+
+# 🧪 Test and coverage
+.coverage
+.coverage.*
+.tox/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+htmlcov/
+
+# 📚 Migrations
+# DO NOT ignore: news/migrations/
+# Only ignore auto-generated pyc files inside
+
+# 🧠 IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.iws
+*.swp
+*.DS_Store
+.history
+
+# PyCharm-specific
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/aws.xml
+.idea/**/contentModel.xml
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+
+# IntelliJ
+out/
+
+# JIRA plugin
+atlassian-ide-plugin.xml
+
+# 📦 Packaging and distribution
+.Python
+build/
+dist/
+downloads/
+develop-eggs/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.whl
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+
+# 📄 Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 📄 Jupyter
+.ipynb_checkpoints/
+
+# 🐳 Docker
+*.dockerfile
+docker-compose

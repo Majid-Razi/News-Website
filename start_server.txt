@@ -1,0 +1,4 @@
+paste this command in CMD:
+
+"C:\Postgres17\pgsql\bin\pg_ctl.exe" start -D "C:\Postgres17\pgsql\data" -l "C:\Postgres17\pgsql\logfile.log"
+
